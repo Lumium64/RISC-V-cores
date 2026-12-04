@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="650" viewBox="0 0 1080 650">
+<defs><marker id="ah2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ah374151" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<rect x="0.5" y="0.5" width="1079" height="649" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+<rect x="12" y="8" width="298" height="606" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="0" opacity="0.25"/>
+<text x="161.0" y="30.7" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">IF（フェッチ）</text>
+<rect x="314" y="8" width="219" height="606" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="0" opacity="0.25"/>
+<text x="423.5" y="30.7" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#16a34a" text-anchor="middle">ID（デコード）</text>
+<rect x="537" y="8" width="243" height="606" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="0" opacity="0.25"/>
+<text x="658.5" y="30.7" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">EX（実行）</text>
+<rect x="784" y="8" width="169" height="606" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="0" opacity="0.25"/>
+<text x="868.5" y="30.7" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#7c3aed" text-anchor="middle">MEM（メモリ）</text>
+<rect x="957" y="8" width="111" height="606" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="0" opacity="0.25"/>
+<text x="1012.5" y="30.7" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#dc2626" text-anchor="middle">WB（書戻し）</text>
+<polygon points="70,250 96,260 96,330 70,340" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="83" y="352.8" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle">次PC</text>
+<text x="83" y="367.1" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle">MUX</text>
+<rect x="120" y="270" width="50" height="50" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="145.0" y="300.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">PC</text>
+<path d="M 96,295 L 120,295" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<rect x="215" y="255" width="90" height="80" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="260.0" y="291.2" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">命令メモリ</text>
+<text x="260.0" y="308.1" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">IMEM</text>
+<path d="M 170,295 L 215,295" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<circle cx="185" cy="295" r="3.2" fill="#374151"/>
+<rect x="215" y="395" width="60" height="40" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="245.0" y="420.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">+4</text>
+<path d="M 185,295 L 185,492 L 625,492" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<circle cx="185" cy="415" r="3.2" fill="#374151"/>
+<path d="M 185,415 L 215,415" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="240" y="488.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle">PC</text>
+<path d="M 305,295 L 320,295" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M 320,110 L 320,445" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="320" cy="295" r="3.2" fill="#374151"/>
+<text x="300" y="242.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="end">instr</text>
+<path d="M 320,110 L 345,110" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 320,245 L 345,245" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 320,275 L 345,275" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 320,305 L 345,305" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 320,445 L 345,445" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<rect x="345" y="75" width="160" height="70" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="425.0" y="106.2" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">デコーダ</text>
+<text x="425.0" y="123.1" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">（制御ユニット）</text>
+<text x="425" y="176.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="middle">制御信号 → 青い点線の先へ</text>
+<rect x="345" y="225" width="160" height="150" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="425" y="292.2" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">レジスタ</text>
+<text x="425" y="309.1" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">ファイル</text>
+<text x="352" y="249.0" font-family="'Consolas','Menlo','DejaVu Sans Mono','IPAexGothic',monospace" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start">rs1</text>
+<text x="352" y="279.0" font-family="'Consolas','Menlo','DejaVu Sans Mono','IPAexGothic',monospace" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start">rs2</text>
+<text x="352" y="309.0" font-family="'Consolas','Menlo','DejaVu Sans Mono','IPAexGothic',monospace" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start">rd</text>
+<text x="352" y="354.0" font-family="'Consolas','Menlo','DejaVu Sans Mono','IPAexGothic',monospace" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start">wd</text>
+<text x="498" y="256.0" font-family="'Consolas','Menlo','DejaVu Sans Mono','IPAexGothic',monospace" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="end">rd1</text>
+<text x="498" y="337.0" font-family="'Consolas','Menlo','DejaVu Sans Mono','IPAexGothic',monospace" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="end">rd2</text>
+<rect x="345" y="420" width="160" height="50" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="425.0" y="441.5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">即値生成器</text>
+<text x="425.0" y="457.1" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">ImmGen</text>
+<path d="M 425,200 L 425,225" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah2563eb)"/>
+<text x="425" y="197.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="middle">reg_write</text>
+<path d="M 425,396 L 425,420" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah2563eb)"/>
+<text x="425" y="392.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="middle">imm_type</text>
+<path d="M 505,252 L 580,252" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="528" y="243.6" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="10" font-weight="normal" fill="#6b7280" text-anchor="middle">rs1_data</text>
+<circle cx="540" cy="252" r="3.2" fill="#374151"/>
+<path d="M 540,252 L 540,162 L 600,162" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 505,333 L 580,333" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="528" y="324.6" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="10" font-weight="normal" fill="#6b7280" text-anchor="middle">rs2_data</text>
+<circle cx="550" cy="333" r="3.2" fill="#374151"/>
+<path d="M 550,333 L 550,180 L 600,180" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 550,333 L 550,405 L 775,405 L 775,345 L 800,345" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="690" y="421.6" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="10" font-weight="normal" fill="#6b7280" text-anchor="middle">rs2_data（ストア用）</text>
+<path d="M 505,445 L 570,445" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="530" y="437.6" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="10" font-weight="normal" fill="#6b7280" text-anchor="middle">imm</text>
+<path d="M 570,445 L 570,357 L 580,357" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 570,445 L 570,467 L 625,467" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<circle cx="570" cy="445" r="3.2" fill="#374151"/>
+<circle cx="562" cy="492" r="3.2" fill="#374151"/>
+<path d="M 562,492 L 562,270 L 580,270" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 568,288 L 580,288" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="573" y="284.6" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="10" font-weight="normal" fill="#6b7280" text-anchor="middle">0</text>
+<polygon points="580,238 606,248 606,292 580,302" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="580,318 606,328 606,362 580,372" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M 593,215 L 593,243" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah2563eb)"/>
+<text x="593" y="211.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="middle">alu_a_sel</text>
+<path d="M 593,393 L 593,368" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah2563eb)"/>
+<text x="597" y="396.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="start">alu_b_sel</text>
+<rect x="600" y="140" width="120" height="50" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="660.0" y="169.7" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">分岐比較器</text>
+<path d="M 660,115 L 660,140" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah2563eb)"/>
+<text x="660" y="112.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="middle">funct3</text>
+<polygon points="640,235 700,271.25 700,343.75 640,380 640,319.1 656.8,307.5 640,295.9" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="677.2" y="312.9" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">ALU</text>
+<path d="M 606,270 L 640,270" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 606,345 L 640,345" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 670,215 L 670,252" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah2563eb)"/>
+<text x="670" y="211.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="middle">alu_op</text>
+<rect x="625" y="455" width="80" height="45" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="665.0" y="481.8" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">PC + imm</text>
+<rect x="800" y="235" width="120" height="140" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="860" y="258.2" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">LSU ＋</text>
+<text x="860" y="275.1" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">データメモリ</text>
+<text x="806" y="311.0" font-family="'Consolas','Menlo','DejaVu Sans Mono','IPAexGothic',monospace" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start">addr</text>
+<text x="806" y="349.0" font-family="'Consolas','Menlo','DejaVu Sans Mono','IPAexGothic',monospace" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start">wdata</text>
+<path d="M 700,307 L 800,307" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="725" y="299.6" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="10" font-weight="normal" fill="#6b7280" text-anchor="middle">alu_y</text>
+<circle cx="750" cy="307" r="3.2" fill="#374151"/>
+<path d="M 860,400 L 860,375" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah2563eb)"/>
+<text x="860" y="416.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="middle">mem_write / funct3</text>
+<polygon points="990,240 1016,250 1016,340 990,350" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M 1003,200 L 1003,246" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah2563eb)"/>
+<text x="1003" y="196.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="middle">wb_sel</text>
+<path d="M 750,307 L 750,222 L 965,222 L 965,262 L 990,262" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 920,297 L 990,297" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="955" y="289.6" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="10" font-weight="normal" fill="#6b7280" text-anchor="middle">load_data</text>
+<path d="M 1016,295 L 1040,295 L 1040,600 L 332,600 L 332,350 L 345,350" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="700" y="596.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle">wb_data（rd へ書き込み）</text>
+<path d="M 275,415 L 290,415 L 290,570" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="290" cy="570" r="3.2" fill="#374151"/>
+<path d="M 290,570 L 40,570 L 40,272 L 70,272" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<path d="M 290,570 L 980,570 L 980,330 L 990,330" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="170" y="566.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle">PC+4</text>
+<text x="640" y="566.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle">PC+4（jal/jalr の戻り先）</text>
+<path d="M 705,477 L 730,477 L 730,550 L 50,550 L 50,297 L 70,297" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="420" y="546.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle">PC+imm（分岐・jal の飛び先）</text>
+<path d="M 750,307 L 750,530 L 60,530 L 60,322 L 70,322" fill="none" stroke="#374151" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah374151)"/>
+<text x="420" y="526.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle">(rs1+imm) &amp; ~1（jalr の飛び先）</text>
+<path d="M 720,165 L 745,165 L 745,60 L 76,60 L 76,253" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah2563eb)"/>
+<text x="420" y="56.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="middle">taken（分岐成立）</text>
+<path d="M 345,95 L 90,95 L 90,257" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah2563eb)"/>
+<text x="215" y="91.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="11" font-weight="normal" fill="#2563eb" text-anchor="middle">branch / jal / jalr</text>
+<path d="M 330,632 L 370,632" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round"/>
+<text x="378" y="636.3" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start">データ</text>
+<path d="M 450,632 L 490,632" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="498" y="636.3" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start">制御信号（デコーダ・分岐比較器から）</text>
+<circle cx="740" cy="632" r="3.2" fill="#374151"/>
+<text x="750" y="636.3" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','Meiryo','IPAexGothic',sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start">分岐点</text>
+</svg>
